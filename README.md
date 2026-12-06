@@ -39,6 +39,7 @@ I build with Python, data, and machine learning at my core — and I'm currently
   <a href="https://www.oracle.com/java/"><img src="./assets/icons/java.svg" width="48" height="48" alt="Java" title="Java" /></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="./assets/icons/javascript.svg" width="48" height="48" alt="JavaScript" title="JavaScript" /></a>
   <a href="https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_dev_guide.htm"><img src="./assets/icons/apex.svg" width="48" height="48" alt="Apex" title="Apex" /></a>
+  <a href="https://help.sap.com/docs/abap-cloud/abap-keywords-standard-abap/abenabap.html"><img src="./assets/icons/abap.svg" width="48" height="48" alt="ABAP" title="ABAP" /></a>
 </p>
 
 **Frameworks**
